@@ -1,6 +1,23 @@
 [
   {
     "city": "珠海",
+    "event_date": "2026-12-11",
+    "event_time": "17:40",
+    "event_type": "set_2",
+    "model": "OpenMeteo",
+    "quality_value": 0.004,
+    "quality_label": "不烧",
+    "quality_raw": "0.004（不烧）",
+    "aod_value": 0.253,
+    "aod_label": "还不错",
+    "aod_raw": "0.253（还不错）",
+    "image_url": "",
+    "sunset_azimuth": 245.1,
+    "fetch_time": "2026-12-10T11:59:07.334000+08:00",
+    "notified": false
+  },
+  {
+    "city": "珠海",
     "event_date": "2026-12-10",
     "event_time": "17:39",
     "event_type": "set_2",
@@ -14,6 +31,23 @@
     "image_url": "",
     "sunset_azimuth": 245.2,
     "fetch_time": "2026-12-09T20:27:40.039350+08:00",
+    "notified": false
+  },
+  {
+    "city": "珠海",
+    "event_date": "2026-12-10",
+    "event_time": "17:39",
+    "event_type": "set_1",
+    "model": "OpenMeteo",
+    "quality_value": 0.566,
+    "quality_label": "中等烧",
+    "quality_raw": "0.566（中等烧）",
+    "aod_value": 0.293,
+    "aod_label": "还不错",
+    "aod_raw": "0.293（还不错）",
+    "image_url": "",
+    "sunset_azimuth": 245.2,
+    "fetch_time": "2026-12-10T11:59:06.605432+08:00",
     "notified": false
   },
   {
