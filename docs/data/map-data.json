@@ -7,7 +7,7 @@
   "sunset": {
     "azimuth": 245.0,
     "time": "17:40",
-    "quality_value": 0.006,
+    "quality_value": 0.003,
     "quality_label": "不烧",
     "aod_value": 0.197,
     "aod_label": "水晶",
