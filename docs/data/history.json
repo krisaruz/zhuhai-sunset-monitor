@@ -5,15 +5,15 @@
     "event_time": "17:43",
     "event_type": "set_2",
     "model": "OpenMeteo",
-    "quality_value": 0.146,
-    "quality_label": "小烧",
-    "quality_raw": "0.146（小烧）",
+    "quality_value": 0.013,
+    "quality_label": "微烧",
+    "quality_raw": "0.013（微烧）",
     "aod_value": 0.133,
     "aod_label": "水晶",
     "aod_raw": "0.133（水晶）",
     "image_url": "",
     "sunset_azimuth": 244.7,
-    "fetch_time": "2026-12-19T18:31:03.975976+08:00",
+    "fetch_time": "2026-12-19T23:43:54.992112+08:00",
     "notified": false
   },
   {
@@ -47,7 +47,7 @@
     "aod_raw": "0.203（还不错）",
     "image_url": "",
     "sunset_azimuth": 244.7,
-    "fetch_time": "2026-12-19T18:31:03.493951+08:00",
+    "fetch_time": "2026-12-19T23:43:54.539352+08:00",
     "notified": false
   },
   {
