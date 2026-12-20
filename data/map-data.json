@@ -3,13 +3,13 @@
     "lat": 22.27,
     "lon": 113.58
   },
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sunset": {
     "azimuth": 244.7,
-    "time": "17:43",
-    "quality_value": 0.01,
+    "time": "17:44",
+    "quality_value": 0.042,
     "quality_label": "微烧",
-    "aod_value": 0.133,
+    "aod_value": 0.19,
     "aod_label": "水晶",
     "image_url": ""
   },
@@ -28,7 +28,7 @@
         "日落步道"
       ],
       "description": "珠海最著名的海滨步道，沿海岸线延伸，视野开阔无遮挡",
-      "suggested_arrival": "17:13",
+      "suggested_arrival": "17:14",
       "map_url": "https://uri.amap.com/marker?position=113.5720,22.2475&name=情侣路"
     },
     {
@@ -45,7 +45,7 @@
         "海边"
       ],
       "description": "珠海地标，石雕渔女矗立海中，日落时可拍摄经典剪影",
-      "suggested_arrival": "17:13",
+      "suggested_arrival": "17:14",
       "map_url": "https://uri.amap.com/marker?position=113.5765,22.2530&name=珠海渔女"
     },
     {
@@ -62,121 +62,121 @@
         "桥梁"
       ],
       "description": "可拍摄澳门城市天际线与日落的组合，现代都市感",
-      "suggested_arrival": "17:13",
+      "suggested_arrival": "17:14",
       "map_url": "https://uri.amap.com/marker?position=113.5350,22.1850&name=横琴大桥"
     }
   ],
   "sun_path": [
     {
-      "lat": 22.258442,
-      "lon": 113.6064,
+      "lat": 22.258437,
+      "lon": 113.606398,
       "azimuth": 115.3,
       "altitude": -0.3,
-      "time": "07:02",
+      "time": "07:03",
       "color": "#ffd700"
     },
     {
-      "lat": 22.257179,
-      "lon": 113.60571,
+      "lat": 22.257174,
+      "lon": 113.605708,
       "azimuth": 118.3,
       "altitude": 5.9,
-      "time": "07:32",
+      "time": "07:33",
       "color": "#ffd000"
     },
     {
-      "lat": 22.255794,
-      "lon": 113.604846,
+      "lat": 22.25579,
+      "lon": 113.604843,
       "azimuth": 121.7,
       "altitude": 11.9,
-      "time": "08:02",
+      "time": "08:03",
       "color": "#ffc900"
     },
     {
-      "lat": 22.254278,
-      "lon": 113.603755,
+      "lat": 22.254273,
+      "lon": 113.603752,
       "azimuth": 125.6,
       "altitude": 17.7,
-      "time": "08:32",
+      "time": "08:33",
       "color": "#ffc200"
     },
     {
-      "lat": 22.252626,
-      "lon": 113.602371,
+      "lat": 22.252621,
+      "lon": 113.602367,
       "azimuth": 130.0,
       "altitude": 23.2,
-      "time": "09:02",
+      "time": "09:03",
       "color": "#ffbb00"
     },
     {
-      "lat": 22.25085,
-      "lon": 113.600609,
+      "lat": 22.250846,
+      "lon": 113.600605,
       "azimuth": 135.1,
       "altitude": 28.3,
-      "time": "09:32",
+      "time": "09:33",
       "color": "#ffb400"
     },
     {
-      "lat": 22.24899,
-      "lon": 113.598371,
+      "lat": 22.248986,
+      "lon": 113.598366,
       "azimuth": 141.0,
       "altitude": 32.9,
-      "time": "10:02",
+      "time": "10:03",
       "color": "#ffad00"
     },
     {
-      "lat": 22.247125,
-      "lon": 113.595555,
+      "lat": 22.247122,
+      "lon": 113.59555,
       "azimuth": 147.8,
       "altitude": 37.0,
-      "time": "10:32",
+      "time": "10:33",
       "color": "#ffa600"
     },
     {
-      "lat": 22.245396,
-      "lon": 113.592086,
+      "lat": 22.245394,
+      "lon": 113.592081,
       "azimuth": 155.6,
       "altitude": 40.3,
-      "time": "11:02",
+      "time": "11:03",
       "color": "#ff9f00"
     },
     {
-      "lat": 22.243998,
-      "lon": 113.587968,
+      "lat": 22.243997,
+      "lon": 113.587963,
       "azimuth": 164.2,
       "altitude": 42.7,
-      "time": "11:32",
+      "time": "11:33",
       "color": "#ff9800"
     },
     {
       "lat": 22.243149,
-      "lon": 113.583331,
-      "azimuth": 173.4,
+      "lon": 113.583327,
+      "azimuth": 173.5,
       "altitude": 44.0,
-      "time": "12:02",
+      "time": "12:03",
       "color": "#ff9100"
     },
     {
       "lat": 22.243011,
-      "lon": 113.578453,
+      "lon": 113.57845,
       "azimuth": 183.0,
       "altitude": 44.2,
-      "time": "12:32",
+      "time": "12:33",
       "color": "#ff8b00"
     },
     {
-      "lat": 22.243611,
-      "lon": 113.573689,
+      "lat": 22.243612,
+      "lon": 113.573688,
       "azimuth": 192.5,
       "altitude": 43.3,
-      "time": "13:02",
+      "time": "13:03",
       "color": "#ff8400"
     },
     {
-      "lat": 22.244831,
-      "lon": 113.569357,
+      "lat": 22.244832,
+      "lon": 113.569356,
       "azimuth": 201.4,
       "altitude": 41.3,
-      "time": "13:32",
+      "time": "13:33",
       "color": "#ff7d00"
     },
     {
@@ -184,63 +184,63 @@
       "lon": 113.565644,
       "azimuth": 209.4,
       "altitude": 38.3,
-      "time": "14:02",
+      "time": "14:03",
       "color": "#ff7600"
     },
     {
-      "lat": 22.248298,
+      "lat": 22.248297,
       "lon": 113.562594,
       "azimuth": 216.6,
       "altitude": 34.5,
-      "time": "14:32",
+      "time": "14:33",
       "color": "#ff6f00"
     },
     {
-      "lat": 22.250172,
-      "lon": 113.560154,
+      "lat": 22.250171,
+      "lon": 113.560155,
       "azimuth": 222.8,
       "altitude": 30.1,
-      "time": "15:02",
+      "time": "15:03",
       "color": "#ff6800"
     },
     {
-      "lat": 22.251984,
-      "lon": 113.558229,
+      "lat": 22.251983,
+      "lon": 113.55823,
       "azimuth": 228.2,
       "altitude": 25.1,
-      "time": "15:32",
+      "time": "15:33",
       "color": "#ff6100"
     },
     {
-      "lat": 22.253684,
-      "lon": 113.556717,
+      "lat": 22.253683,
+      "lon": 113.556718,
       "azimuth": 232.9,
       "altitude": 19.8,
-      "time": "16:02",
+      "time": "16:03",
       "color": "#ff5a00"
     },
     {
-      "lat": 22.255251,
-      "lon": 113.555527,
+      "lat": 22.255249,
+      "lon": 113.555528,
       "azimuth": 236.9,
       "altitude": 14.1,
-      "time": "16:32",
+      "time": "16:33",
       "color": "#ff5300"
     },
     {
-      "lat": 22.256683,
-      "lon": 113.554586,
+      "lat": 22.256681,
+      "lon": 113.554587,
       "azimuth": 240.5,
-      "altitude": 8.2,
-      "time": "17:02",
+      "altitude": 8.1,
+      "time": "17:03",
       "color": "#ff4c00"
     },
     {
-      "lat": 22.257989,
-      "lon": 113.553837,
+      "lat": 22.257987,
+      "lon": 113.553838,
       "azimuth": 243.6,
       "altitude": 2.0,
-      "time": "17:32",
+      "time": "17:33",
       "color": "#ff4600"
     }
   ]
